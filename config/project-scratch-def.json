@@ -1,21 +1,13 @@
 {
-  "orgName": "Helios Energy",
+  "orgName": "benpapworth company",
   "edition": "Developer",
-  "language": "en_US",
-  "hasSampleData": false,
-  "features": [],
+  "features": ["EnableSetPasswordInApi"],
   "settings": {
     "lightningExperienceSettings": {
       "enableS1DesktopEnabled": true
     },
     "mobileSettings": {
       "enableS1EncryptedStoragePref2": false
-    },
-    "fieldServiceSettings": {
-      "fieldServiceOrgPref": false
-    },
-    "workDotComSettings": {
-      "enableWorkThanksPref": false
     }
   }
 }
